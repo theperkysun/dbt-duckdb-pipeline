@@ -1,0 +1,17 @@
+==================== 2026-12-24T18:38:31.743010Z | 01a2a958-ff12-75b0-a5d6-7a373169e0cd ====================
+18:38:31.751244 [info ]: Installing dbt project and profile setup
+18:38:31.825904 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:38:31.830127 [info ]: Success Project created successfully!
+18:38:31.831104 [info ]: Info Project name: analytics
+18:38:31.832136 [info ]: Info Project directory: analytics
+18:38:31.833638 [info ]: Info Setting up your profile...
+18:38:31.837303 [info ]: Info Creating new profile...
+==================== 2026-12-24T18:39:48.745786Z | 01a2a95a-2c03-7382-8797-849df5548732 ====================
+18:39:48.746596 [info ]: Installing dbt project and profile setup
+18:39:48.807947 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:39:48.809083 [info ]: Success Project created successfully!
+18:39:48.810091 [info ]: Info Project name: analytics
+18:39:48.810757 [info ]: Info Project directory: analytics
+18:39:49.728950 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [983ms]
