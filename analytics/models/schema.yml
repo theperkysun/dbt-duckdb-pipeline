@@ -50,3 +50,22 @@ models:
         description: "Location of the job postings"
       - name : postings
         description: "Count of job postings for the given location"
+  - name: monthly_summary
+    description: "Monthly summary of job postings"
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name : month
+        description: "Month of the job postings"
+        data_tests:
+          - not_null
+          - unique 
+      - name : total_postings
+        description: "Total count of job postings for the given month"
+      - name : remote_postings
+        description: "Count of remote job postings for the given month"
+      - name : pct_remote
+        description: "Percentage of remote job postings for the given month"
+        
