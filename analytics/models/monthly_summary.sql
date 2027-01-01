@@ -16,3 +16,4 @@ SELECT month, total_postings, remote_postings,
 FROM totals
 JOIN remote USING (month)
 ORDER BY month
+
