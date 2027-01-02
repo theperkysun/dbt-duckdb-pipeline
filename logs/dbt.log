@@ -15,3 +15,12 @@
 18:39:49.728950 [info ]: 
 ==================== Execution Summary =====================
 Finished 'init' successfully [983ms]
+==================== 2027-01-02T09:05:04.301480Z | 01a2d5a5-3726-79d2-b006-a9ad0e20a5b8 ====================
+09:05:04.304130 [error]: [Generic (dbt1000)]: dbt docs serve: no data to serve
+
+Information schema not found: ../docs\info_schema\v1
+Run `dbt build` or `dbt docs generate` to write it,
+or pass `--target-path <DIR>` pointing at a directory that contains it.
+09:05:05.142810 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' with 1 error [841ms]
